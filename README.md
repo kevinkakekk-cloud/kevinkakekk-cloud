@@ -3,7 +3,7 @@
 <h2>👨‍💻 Cybersecurity Projects:</h2>
 
 - <b>Python Trivia Game</b>
-   - add the link to your repo
+   - (https://github.com/kevinkakekk-cloud/Python_Trivia_Game_Project)
 
 <h2>📺 Popular YouTube Videos</h2>
 
