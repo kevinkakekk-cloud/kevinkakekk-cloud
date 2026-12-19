@@ -2,7 +2,7 @@
 
 <h2>👨‍💻 Cybersecurity Projects:</h2>
 
-- <b>Python Trivia Game</b>
+- <b>Linux Server Security: Incident Investigation & Hardening</b>
    - (https://github.com/kevinkakekk-cloud/linux-compromised-server)
 
 <h2>📺 Popular YouTube Videos</h2>
