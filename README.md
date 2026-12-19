@@ -3,7 +3,7 @@
 <h2>👨‍💻 Cybersecurity Projects:</h2>
 
 - <b>Python Trivia Game</b>
-   - (https://github.com/kevinkakekk-cloud/Python_Trivia_Game_Project)
+   - (https://github.com/kevinkakekk-cloud/linux-compromised-server)
 
 <h2>📺 Popular YouTube Videos</h2>
 
